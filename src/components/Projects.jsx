@@ -6,7 +6,7 @@ import { GithubIcon } from './Icons'
 const imagens = {
   correnem: { src: '/correnem-tela.png', posicao: 'left top' },
   agrobot: { src: '/agrobot-tela.png', posicao: 'left top' },
-  bemcicatri: { src: '/bemcicatri-tela.png', posicao: 'left center' },
+  sheetboard: { src: '/sheetboard-tela.png', posicao: 'left center' },
   album: { src: '/album-tela.png', posicao: 'center' },
 }
 

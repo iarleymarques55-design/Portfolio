@@ -101,30 +101,22 @@ Assistente inteligente para produtores rurais e agrônomos. Responde a consultas
 
 ---
 
-### 03 · BemCicatri
-**Sistema clínico offline-first para tratamento de úlceras diabéticas**
+### 03 · Sheetboard
+**Planilhas viram painéis interativos, com perguntas em linguagem natural via IA**
 
-`Saúde & Offline-First` · `Em produção` · 2026
+`IA & Dados` · `Em produção` · Set/2026 – Out/2026
 
-Software médico para acompanhar o tratamento de feridas e de pés diabéticos e a evolução de cada caso. Funciona sem internet, então profissionais de saúde conseguem registrar em campo as avaliações na escala de Wagner e os valores de HbA1c.
+Aplicação web que organiza, analisa e transforma planilhas em gráficos e relatórios interativos. Depois de montar o painel, o usuário pode fazer perguntas sobre os próprios dados e receber a resposta da IA.
 
-**Problema resolvido:** visitas domiciliares muitas vezes não têm conexão, e o acompanhamento de feridas precisa seguir um padrão.
-
-| Métrica | Valor |
-|---|---|
-| Disponibilidade | 100% offline-first |
-| Protocolo | Escala de Wagner e HbA1c |
-| Segurança | JWT + bcrypt |
+**Problema resolvido:** planilhas bagunçadas são difíceis de ler e transformar em informação útil sem conhecimento técnico.
 
 **Destaques**
-- Arquitetura offline-first com sincronização bidirecional via IndexedDB e LocalStorage
-- Simulador clínico baseado na escala internacional de Wagner e no controle glicêmico (HbA1c)
-- Gráficos interativos da evolução da cicatrização e projeção do tempo de recuperação
-- Autenticação com Google OAuth e JWT, e senhas criptografadas com bcrypt
+- Importação de planilhas e geração automática de painéis com indicadores e gráficos
+- Relatórios interativos para acompanhar os dados
+- Perguntas em linguagem natural sobre os dados, respondidas por IA
+- 100% online, com cadastro gratuito e sem cartão de crédito
 
-**Stack:** Node.js · Express · PostgreSQL (AWS) · IndexedDB · LocalStorage · JWT · Google OAuth · SSE · bcrypt · Railway
-
-🔗 [Ver online](https://bemcicatri-2-production-37a0.up.railway.app) · [GitHub](https://github.com/iarleymarques55-design)
+🔗 [Ver online](https://sheetboard.up.railway.app) · [Código no GitHub](https://github.com/iarleymarques55-design/sheetboard)
 
 ---
 
